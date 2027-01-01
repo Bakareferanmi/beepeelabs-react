@@ -13,7 +13,7 @@ export default function Footer({ onOpenPrivacy }) {
   return (
     <footer className="bg-ink text-paper px-5 md:px-10 py-10 flex flex-col md:flex-row items-center justify-between gap-6">
       <div className="flex flex-col md:flex-row items-center gap-2 md:gap-4">
-        <div className="font-mono text-xs text-muted-inverse">&copy; 2026 Bakare Oluwaferanmi. All rights reserved.</div>
+        <div className="font-mono text-xs text-muted-inverse">&copy; 2027 Bakare Oluwaferanmi. All rights reserved.</div>
         <button
           onClick={onOpenPrivacy}
           className="font-mono text-xs text-muted-inverse hover:text-yellow underline underline-offset-2 transition-colors"
